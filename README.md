@@ -9,7 +9,7 @@ Dosen pengampu: Dr. Budhi Irawan, S.Si., M.T.
 |---|---|
 | Aqiila Sabbiha | 101032400037 |
 | Ghaitsa Najwa Sakib | 101032400118 |
-| Selfi Hafizah Humairoh  | 10103240227 |
+| Selfi Hafizah Humairoh  | 101032400227 |
 
 ## Deskripsi
 Sistem mengklasifikasikan air layak atau tidak layak minum dari 9 parameter kimia (pH, hardness, solids, chloramines, sulfate, conductivity, organic carbon, trihalomethanes, turbidity) menggunakan K-Nearest Neighbors sebagai prototipe penyaring awal sebelum uji laboratorium.
